@@ -1,0 +1,47 @@
+{
+    "app": {
+        "title": "今天吃什么",
+        "subtitle": "别纠结，让命运来决定",
+        "greetings": {
+            "morning": "早安！早餐吃点好的",
+            "noon": "午饭时间到！",
+            "afternoon": "下午茶时间？",
+            "evening": "晚餐吃什么？",
+            "night": "深夜食堂开启"
+        },
+        "sections": {
+            "popular": "热门分类",
+            "history": "刚刚吃过"
+        }
+    },
+    "modes": {
+        "goOut": {
+            "title": "出门吃",
+            "subtitle": "发现附近餐厅"
+        },
+        "delivery": {
+            "title": "点外卖",
+            "subtitle": "美团外卖上门"
+        },
+        "cook": {
+            "title": "自己做",
+            "subtitle": "在家做美食"
+        }
+    },
+    "actions": {
+        "startDeciding": "开始选择",
+        "spinAgain": "换一个",
+        "backHome": "返回首页",
+        "navigate": "去导航",
+        "openMeituan": "打开美团",
+        "saveRecipe": "收藏菜谱"
+    },
+    "spin": {
+        "goTo": "今天去吃...",
+        "order": "今天点...",
+        "cook": "今天做..."
+    },
+    "common": {
+        "loading": "加载中..."
+    }
+}

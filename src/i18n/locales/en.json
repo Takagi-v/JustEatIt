@@ -1,0 +1,47 @@
+{
+    "app": {
+        "title": "Eat What?",
+        "subtitle": "Don't stress, let fate decide",
+        "greetings": {
+            "morning": "Good Morning! Breakfast?",
+            "noon": "It's Lunch Time!",
+            "afternoon": "Afternoon Tea?",
+            "evening": "Dinner Time!",
+            "night": "Late Night Snacks"
+        },
+        "sections": {
+            "popular": "Popular Now",
+            "history": "Recent Picks"
+        }
+    },
+    "modes": {
+        "goOut": {
+            "title": "Go Out",
+            "subtitle": "Find restaurants nearby"
+        },
+        "delivery": {
+            "title": "Delivery",
+            "subtitle": "Order from Meituan"
+        },
+        "cook": {
+            "title": "Cook",
+            "subtitle": "Homemade recipes"
+        }
+    },
+    "actions": {
+        "startDeciding": "Start Deciding",
+        "spinAgain": "Spin Again",
+        "backHome": "Back Home",
+        "navigate": "Navigate",
+        "openMeituan": "Open Meituan",
+        "saveRecipe": "Save Recipe"
+    },
+    "spin": {
+        "goTo": "You should go to...",
+        "order": "You should order...",
+        "cook": "You should cook..."
+    },
+    "common": {
+        "loading": "Loading..."
+    }
+}
